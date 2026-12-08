@@ -8,6 +8,7 @@
 - Жумат Арай
 - Батырбаева Балжан Даулетовна
 
+## Team contribution statement
 | Team member | Main responsibilities |
 |---|---|
 | Қазыхан Мұхамедәли Қызметханұлы | Problem definition and research hypotheses; dataset selection and description; data preprocessing (duplicates, missing values, outliers, encoding, scaling, transformation) |
@@ -67,8 +68,8 @@ A full run takes a few minutes on Kaggle. Most of the time goes to hyperparamete
 .
 ├── README.md                     # this file
 ├── Final_Data_Mining.ipynb       # full analysis and modelling notebook
-├── report.pdf                    # project report
-├── presentation.pdf              # presentation slides
+├── Data_Mining_Final_Report.pdf  # project report
+├── Final_Presentation.pdf        # presentation slides
 └── bank_account_fraud/           # created by the notebook
     ├── data/                     # dataset overview, feature descriptions, class distribution, missing values
     ├── preprocessing/
